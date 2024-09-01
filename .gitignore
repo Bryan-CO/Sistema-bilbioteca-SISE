@@ -1,1 +1,4 @@
 build/
+bin/
+config.bat
+node_modules
